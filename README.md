@@ -74,7 +74,8 @@ Tracking my daily progress through freeCodeCamp's Responsive Web Design curricul
 - **Built:** Travel Agency Page Lab.
 - **Takeaway:** Combining forms, media, and semantic sections creates complete web layouts.
 - **Project:** [View Travel Agency Page](https://github
-  ----
+  
+  ---
   
 #### Day 11 - July 27, 2026
 - **Learned:** HTML audio (`<audio>`) and video (`<video>`) elements, media sources, and playback attributes.
