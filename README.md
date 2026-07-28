@@ -45,7 +45,7 @@ Tracking my daily progress through freeCodeCamp's Responsive Web Design curricul
 - **Learned:** Structuring multi-step content and standalone pages.
 - **Built:** Recipe Page Lab.
 - **Takeaway:** Structuring lists (`<ol>`, `<ul>`) cleanly improves readability.
-- **Project:** [View Recipe Page]([https://github.com/your-username/web-development-journal/blob/main/recipe-page.html](https://github.com/BigAli371/My-coding-Journal/blob/980aa9c6e438953a89e8a55cb4728765276f4cc0/index.html)
+- **Project:** [View Recipe Page](https://github.com/BigAli371/My-coding-Journal/blob/980aa9c6e438953a89e8a55cb4728765276f4cc0/index.html)
 
 ---
 
